@@ -1,5 +1,5 @@
 Must have:
-- Wenn der Player zu nah ran kommt: dreht sich zum Spieler und bewegt sich auf ihn zu
+- Wenn der [Player](https://github.com/BennXYZ/mech-diablo-programming-department/wiki/Player) zu nah ran kommt: dreht sich zum Spieler und bewegt sich auf ihn zu
 - verliert wieder interesse, wenn sich Spieler distanziert
 
 
