@@ -6,4 +6,5 @@ Must have:
 
 Nice to have:
 - durch Input kommt ein Pause-Bildschirm, der das Spiel einfriert
-- Pause-Bildschirm mit Button, der zurück zum Main-Menu führt
+- Pause-Bildschirm mit Button, der zurück zum 
+[Main-Menu](https://github.com/BennXYZ/mech-diablo-programming-department/wiki/Main-Menu) führt
