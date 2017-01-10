@@ -5,3 +5,5 @@ Must have:
 - andere Objekte, mit denen der Player kollidiert
 
 Nice to have:
+- durch Input kommt ein Pause-Bildschirm, der das Spiel einfriert
+- Pause-Bildschirm mit Button, der zurück zum Main-Menu führt
