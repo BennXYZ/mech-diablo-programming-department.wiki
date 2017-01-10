@@ -3,4 +3,4 @@ Must have:
 - Button der zum "Ingame" führt
 
 Nice to have:
-- Credits
+- Button der zu einer "Credtits"-Scene führt
