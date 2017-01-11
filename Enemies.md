@@ -1,6 +1,9 @@
 Must have:
 - Wenn der [Player](https://github.com/BennXYZ/mech-diablo-programming-department/wiki/Player) zu nah ran kommt: dreht sich zum Spieler und bewegt sich auf ihn zu
 - verliert wieder interesse, wenn sich Spieler distanziert
+- er braucht Leben (erst mal 3 Stück oder so)
+- schießt Projektile in Blickrichtung, wenn Aggro (Projektil despawnt bei Treffer)
+- verliert Leben, wenn durch Projektil vom Player getroffen
 
 
 Nice to have:
