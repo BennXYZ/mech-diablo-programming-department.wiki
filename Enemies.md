@@ -3,7 +3,7 @@ Must have:
 - verliert wieder interesse, wenn sich Spieler distanziert
 - er braucht Leben (erst mal 3 Stück oder so)
 - schießt Projektile in Blickrichtung, wenn Aggro (Projektil despawnt bei Treffer)
-- verliert Leben, wenn durch Projektil vom Player getroffen
+- verliert Leben, wenn durch Projektil vom Player getroffen (mit Marcel zusammen koordinieren)
 
 
 Nice to have:
