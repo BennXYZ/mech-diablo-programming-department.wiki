@@ -6,7 +6,7 @@ Must have:
 - Rechter Analogstick steuert Blickrichtung des Spielers (falls R. Analogstick nicht genutzt: Blickrichtung durch linker Analogstick)
 - er braucht Leben (sagen wir mach 10)
 - durch Drücken von rechter Schultertaste wird ein Projektil in Blickrichtung abgefeuert (Despawngt bei Treffer)
-- Wenn ein Spieler von einem Projektil eines Enemies getroffen wird, despawngt das Projektil und er verliert ein Leben (evtl mit Lukas und Fabian auseinander setzen)
+- Wenn ein Spieler von einem Projektil eines Enemies getroffen wird, despawngt das Projektil und er verliert ein Leben (mit Marcel zusammen koordinieren)
 
 am besten mit [XInput](https://github.com/speps/XInputDotNet) auseinander setzen
 
