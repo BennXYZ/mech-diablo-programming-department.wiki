@@ -11,9 +11,11 @@
 - Friendly Fire ist ausgeschaltet. Spieler-Projektile schaden einander nicht und fliegen durch andere Spieler durch.
 - Durch das Drücken von A führt der Spieler einen kurzen Dash in Lauf-Richtung aus (NICHT Ziel-Richtung)
 - Auf Y und B besitzen sich Klassenabhängige Skills.
+- Unter jedem Spieler befindet sich ein Kreis mit einem Pfeil, der einem die genaue Blickrichtung anzeigt.
+- 
 
 Beta-kontent:
-- Tank Klasse mit erhöhten Leben und weniger Leben
+- Tank Klasse mit erhöhten Leben und niedriger Geschwindigkeit
 - Minigun mit hoher Feuerrate und niedrigem Schaden, welche Als Sekundärangriff einen Nahkampf-Angriff besitzt
 - Granatenwerfer, der ein von der Physik beeinflusstes Objekt abfeuert, welches nach ca 2 Sekunden explodiert und Flächenschaden anrichtet
 - Skill 1: erzeugt für ca 4 Sekunden ein Schild in Blickrichtung, dass Schaden aus dieser Richtung abfängt.
