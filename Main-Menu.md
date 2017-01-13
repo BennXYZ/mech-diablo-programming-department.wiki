@@ -1,7 +1,17 @@
-Scene mit Buttons
-Must have:
-- Button der zur Player-Auswahl führt (erst mal nur Anzahl wählbar) führt. Anschließend Übergang zum [Ingame](https://github.com/BennXYZ/mech-diablo-programming-department/wiki/Ingame)
+Start-Menü
+-
+- Sowohl mit Maus als auch mit Gamepad bedienbar (egal welcher Player)
+- Buttons:
+    - Play
+    - Credits
+- Credits führt Credits-Scene auf, wo halt die Credits sind für diese Credtis-Menschen die die Credits sehen wollen.
 
-Nice to have:
-- Button der zu einer "Credtits"-Scene führt
-- Options-Menu
+Play
+-
+- 4 Felder mit "Press A to Join)
+    - wenn Spieler beigetreten: Klassenauswahl(2 Optionen)
+        - Wenn Klasse gewählt: 2 Felder für Waffen-Auswahl (Linke und Rechte Waffe(jeweils 2 Optionen))
+            - Wenn Waffe gewählt: Auswahl einer Farbe für Textur (3 Optionen oder so)
+                - Wenn Alle beigetretenen Spieler eine Farbe gewählt haben: Start drücken um zu Starten
+- B oder Backspace um einen Schritt zurück zu gehen. Wenn bei der Klassenwahl: Spieler wird wieder entfernt
+- Back drücken um Spieler wieder direkt zu entfernen
