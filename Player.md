@@ -1,4 +1,5 @@
-- lol -
+- lol.
+-
 - Mit Controller Steuerbar
 - Multiplayer funktionalität
 - Bewegrichtung wird mit dem linken Analog-Stick durchgeführt, unabhängig von der Blickrichtung (Stick nach oben bewegt einen immer nach oben)
