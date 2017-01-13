@@ -2,6 +2,7 @@ Allgemeines
 -
 - Multiplayer funktionalität
 - besitzt jeweils eine Klasse mit 2 Skills und 2 Waffen. LB und LT führen die Angriffe der linken Waffe aus, RB und RT die der rechten Waffe.
+- Wenn ein neuer Spieler in einem laufenden Game beitritt wird ihm eine zufällige Klasse und entsprechend 2 zufällige Waffen hinzugefügt
 - Jeder Player besitzt einen individuellen Lifepool
 - Alle Player teilen sich einen sekundären Healthpool
 - Wenn ein Spieler von einem Projektil eines Enemies getroffen wird, despawnt das Projektil und er verliert anhand der Stärke des Projektils Leben
@@ -26,6 +27,8 @@ Beta-kontent
 - Granatenwerfer, der ein von der Physik beeinflusstes Objekt abfeuert, welches nach ca 2 Sekunden explodiert und Flächenschaden anrichtet
 - Skill 1: erzeugt für ca 4 Sekunden ein Schild in Blickrichtung, dass Schaden aus dieser Richtung abfängt.
 - Skill 2: Stomp: erzeugt kurzzeitig ein Feld um sich herum, dass alle Enemies betäubt
+
+- Später 2 Klassen die jeweils für jede Hand eine von 2 Waffen auswählen können.
 
 am besten mit [XInput](https://github.com/speps/XInputDotNet) auseinander setzen
 
