@@ -28,8 +28,7 @@ Beta-kontent
 - Skill 1: erzeugt für ca 4 Sekunden ein Schild in Blickrichtung, dass Schaden aus dieser Richtung abfängt.
 - Skill 2: Stomp: erzeugt kurzzeitig ein Feld um sich herum, dass alle Enemies betäubt
 
-
-- Später 2 Klassen die jeweils für jede Hand eine von 2 Waffen auswählen können.
+Später 2 Klassen die jeweils für jede Hand eine von 2 Waffen auswählen können.
 
 am besten mit [XInput](https://github.com/speps/XInputDotNet) auseinander setzen
 
