@@ -12,7 +12,6 @@
 - Durch das Drücken von A führt der Spieler einen kurzen Dash in Lauf-Richtung aus (NICHT Ziel-Richtung)
 - Auf Y und B besitzen sich Klassenabhängige Skills.
 - Unter jedem Spieler befindet sich ein Kreis mit einem Pfeil, der einem die genaue Blickrichtung anzeigt.
-- 
 
 Beta-kontent:
 - Tank Klasse mit erhöhten Leben und niedriger Geschwindigkeit
