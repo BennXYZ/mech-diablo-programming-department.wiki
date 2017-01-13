@@ -1,6 +1,4 @@
-Must have:
-- folgt dem [Player](https://github.com/BennXYZ/mech-diablo-programming-department/wiki/Player)
-- erkennt den Mittelpunkt, falls mehrere Player vorhanden
-
-Nice to have:
-Ein-/ Auszoombar
+- Folgt dem Spieler
+- erkennt den Mittelpunkt zwischen den Spielern und richtet sich darauf
+- zoomt bis zu einem bestimmten Punkt raus, wenn Spieler am Rand des Fensters sind, Ansonsten können Spieler die Kamera nicht verlassen.
+- Ist angewinkelt
